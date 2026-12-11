@@ -1,0 +1,346 @@
+{
+  "name": "uMIPS-16/8",
+  "version": 1,
+  "word_bits": 16,
+  "registers": {
+    "count": 8,
+    "zero": "$0"
+  },
+  "flags": [
+    "Z",
+    "C"
+  ],
+  "formats": {
+    "R": {
+      "op": [
+        3,
+        0
+      ],
+      "rs": [
+        6,
+        4
+      ],
+      "rt": [
+        9,
+        7
+      ],
+      "rd": [
+        12,
+        10
+      ],
+      "funct": [
+        15,
+        13
+      ]
+    },
+    "I": {
+      "op": [
+        3,
+        0
+      ],
+      "rs": [
+        6,
+        4
+      ],
+      "rt": [
+        9,
+        7
+      ],
+      "imm": [
+        15,
+        10
+      ]
+    },
+    "J": {
+      "op": [
+        3,
+        0
+      ],
+      "target": [
+        15,
+        4
+      ]
+    },
+    "EXT": {
+      "op": [
+        3,
+        0
+      ],
+      "sel": [
+        4,
+        4
+      ],
+      "imm8_lo": [
+        6,
+        5
+      ],
+      "rt": [
+        9,
+        7
+      ],
+      "imm8_hi": [
+        15,
+        10
+      ],
+      "note": "imm8 = {inst[15:10], inst[6:5]}; sel 0 = LLO, 1 = LHI"
+    }
+  },
+  "instructions": [
+    {
+      "mnemonic": "ADD",
+      "format": "R",
+      "op": "0000",
+      "funct": "000",
+      "flags": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "SUB",
+      "format": "R",
+      "op": "0000",
+      "funct": "001",
+      "flags": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "AND",
+      "format": "R",
+      "op": "0000",
+      "funct": "010",
+      "flags": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "OR",
+      "format": "R",
+      "op": "0000",
+      "funct": "011",
+      "flags": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "XOR",
+      "format": "R",
+      "op": "0000",
+      "funct": "100",
+      "flags": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "SLT",
+      "format": "R",
+      "op": "0000",
+      "funct": "101",
+      "flags": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "SLL",
+      "format": "R",
+      "op": "0000",
+      "funct": "110",
+      "flags": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "SRL",
+      "format": "R",
+      "op": "0000",
+      "funct": "111",
+      "flags": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "ADDI",
+      "format": "I",
+      "op": "0001",
+      "subcode": "TODO",
+      "imm_ext": "sign",
+      "flags": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "ANDI",
+      "format": "I",
+      "op": "0001",
+      "subcode": "TODO",
+      "imm_ext": "TODO",
+      "flags": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "ORI",
+      "format": "I",
+      "op": "0001",
+      "subcode": "TODO",
+      "imm_ext": "TODO",
+      "flags": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "XORI",
+      "format": "I",
+      "op": "0001",
+      "subcode": "TODO",
+      "imm_ext": "TODO",
+      "flags": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "SLTI",
+      "format": "I",
+      "op": "0001",
+      "subcode": "TODO",
+      "imm_ext": "sign",
+      "flags": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "SLLI",
+      "format": "I",
+      "op": "0001",
+      "subcode": "TODO",
+      "imm_ext": "TODO",
+      "flags": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "SRLI",
+      "format": "I",
+      "op": "0001",
+      "subcode": "TODO",
+      "imm_ext": "TODO",
+      "flags": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "LW",
+      "format": "I",
+      "op": "1000",
+      "subcode": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "SW",
+      "format": "I",
+      "op": "1000",
+      "subcode": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "BEQ",
+      "format": "I",
+      "op": "1001",
+      "subcode": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "BNE",
+      "format": "I",
+      "op": "1001",
+      "subcode": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "BGTZ",
+      "format": "I",
+      "op": "1001",
+      "subcode": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "BLEZ",
+      "format": "I",
+      "op": "1001",
+      "subcode": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "J",
+      "format": "J",
+      "op": "1010",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "JALR",
+      "format": "TODO",
+      "op": "1011",
+      "subcode": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "JR",
+      "format": "TODO",
+      "op": "1011",
+      "subcode": "TODO",
+      "semantics": "TODO"
+    },
+    {
+      "mnemonic": "HALT",
+      "format": "TODO",
+      "op": "1111",
+      "subcode": "TODO",
+      "semantics": "trap"
+    },
+    {
+      "mnemonic": "BREAK",
+      "format": "TODO",
+      "op": "1111",
+      "subcode": "TODO",
+      "semantics": "trap"
+    },
+    {
+      "extension": true,
+      "format": "EXT",
+      "op": "0010",
+      "reads": [],
+      "writes": [
+        "rt"
+      ],
+      "flags": "unchanged",
+      "rt_zero": "write discarded ($0 hard-wired), no trap",
+      "illegal_encodings": "none: all 4096 words with op=0010 are legal",
+      "cycles": 1,
+      "mnemonic": "LLO",
+      "sel": "0",
+      "syntax": "LLO rt, imm8",
+      "semantics": "rt = {8'h00, imm8}"
+    },
+    {
+      "extension": true,
+      "format": "EXT",
+      "op": "0010",
+      "reads": [
+        "rt"
+      ],
+      "writes": [
+        "rt"
+      ],
+      "flags": "unchanged",
+      "rt_zero": "write discarded ($0 hard-wired), no trap",
+      "illegal_encodings": "none: all 4096 words with op=0010 are legal",
+      "cycles": 1,
+      "mnemonic": "LHI",
+      "sel": "1",
+      "syntax": "LHI rt, imm8",
+      "semantics": "rt = {imm8, rt[7:0]}"
+    }
+  ],
+  "pseudo": {
+    "LI": {
+      "syntax": "LI rt, value16",
+      "extension_on": "0 <= value <= 255 -> LLO rt, value ; otherwise -> LLO rt, value[7:0] ; LHI rt, value[15:8]",
+      "extension_off": "TODO: base-only sequence (ADDI/SLLI/ORI), defined in assembler design"
+    },
+    "LA": {
+      "syntax": "LA rt, label",
+      "expansion": "same as LI with the label's address"
+    },
+    "NOP": "TODO expansion",
+    "MOVE": "TODO expansion",
+    "NOT": "TODO expansion"
+  },
+  "open_questions": [
+    "Base ISA: op 0001 lists 7 I-type instructions but the I format has no free bits to tell them apart (same for op 1001, 1011, 1111). Ask the instructor before Logisim work."
+  ]
+}
