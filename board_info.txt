@@ -1,0 +1,2 @@
+FPGA Board: Sipeed Tang Nano 9K
+Board ID / FPGA Chip Code: GW1NR-LV9QN88PC6/I5
